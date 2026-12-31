@@ -1,0 +1,6 @@
+name: orbit-prism
+version: "0.2.0"
+kind: ui
+author: DanilKulikovCEO
+description: "Turn opt-in Prism prompts into expandable result cards, comparisons and percentage bars."
+requires_hermes: ">=1.0.8"

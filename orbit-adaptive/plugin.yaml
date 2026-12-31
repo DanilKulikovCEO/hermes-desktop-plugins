@@ -1,0 +1,6 @@
+name: orbit-adaptive
+version: "2.1.0"
+kind: ui
+author: DanilKulikovCEO
+description: "Choose per-message response styles and measure focused-chat token deltas with TokenLens."
+requires_hermes: ">=1.0.8"
